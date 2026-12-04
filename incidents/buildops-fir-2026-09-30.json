@@ -1,0 +1,26 @@
+{
+ "certificationPackageOverviewUri": "https://raw.githubusercontent.com/BuildOps-Internal/fedramp-marketplace/main/buildops-frc-cso-pkg.json",
+ "reportType": "Final",
+ "providerTrackingId": "dtj1rvw4fg22",
+ "federalIncidentCoordinator": "fedramp@buildops.com",
+ "incidentDescription": "Vista and Spectrum Integration Issue. An issue affected the sync of receipts and invoices to Vista/Spectrum. This was a third-party integration issue, escalated to the provider. Customers were advised to pause the sync of all records, including receipts and invoices. Public record: https://stspg.io/djkkptkjcp0n",
+ "timeline": {
+  "startedAt": "2026-09-30T13:10:57Z",
+  "milestones": [
+   {
+    "occurredAt": "2026-09-30T13:10:57Z",
+    "milestoneDescription": "Identified. Issue escalated to the provider; customers advised to pause sync of receipts and invoices."
+   },
+   {
+    "occurredAt": "2026-09-30T14:28:17Z",
+    "milestoneDescription": "Monitoring. The issue was addressed and errors were decreasing; recovery not yet confirmed."
+   },
+   {
+    "occurredAt": "2026-09-30T16:01:15Z",
+    "milestoneDescription": "Resolved. The Spectrum and Vista integrations are functioning as expected, and invoices and receipts are syncing successfully."
+   }
+  ]
+ },
+ "functionalImpact": "Sync of receipts and invoices to the Spectrum and Vista integrations was affected.",
+ "resolvedAt": "2026-09-30T16:01:15Z"
+}
