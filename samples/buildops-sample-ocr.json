@@ -1,0 +1,34 @@
+{
+ "certificationPackageOverviewUri": "https://raw.githubusercontent.com/BuildOps-Internal/fedramp-marketplace/main/buildops-frc-cso-pkg.json",
+ "reportPeriod": {
+  "from": "2026-12-01",
+  "to": "2027-02-26"
+ },
+ "certificationDataChanges": [
+  "SAMPLE REPORT for the FedRAMP 20x Class A certification application. Not a real report. Example entry: Certification Package Overview updated to a new version, with the change summarized here."
+ ],
+ "plannedCertificationDataChanges": {
+  "planningHorizonThrough": "2027-05-31",
+  "changes": [
+   "SAMPLE REPORT for the FedRAMP 20x Class A certification application. Not a real report. Example entry: planned updates to the Security Decision Record as open items are closed by their fix dates."
+  ]
+ },
+ "acceptedVulnerabilities": "SAMPLE REPORT for the FedRAMP 20x Class A certification application. Not a real report. Example entry: summary of accepted vulnerabilities. Full records are reported per VER-RPT-AVI.",
+ "transformativeChanges": [],
+ "updatedRecommendations": [
+  "SAMPLE REPORT for the FedRAMP 20x Class A certification application. Not a real report. Example entry: updated configuration or usage recommendations for agency customers."
+ ],
+ "activeAgencies": [],
+ "reportableIncidents": {
+  "incidents": [
+   {
+    "summary": "SAMPLE REPORT for the FedRAMP 20x Class A certification application. Not a real report. Example incident summary.",
+    "occurredAt": "2027-01-15T14:00:00Z",
+    "resolvedAt": "2027-01-15T18:00:00Z",
+    "incidentLessonsLearned": [
+     "Example lesson learned."
+    ]
+   }
+  ]
+ }
+}
