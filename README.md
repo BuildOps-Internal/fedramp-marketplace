@@ -5,13 +5,13 @@ BuildOps is applying for **FedRAMP 20x Class A** certification. This repository 
 | | |
 |---|---|
 | Certification type | FedRAMP 20x, Class A (in process) |
+| FedRAMP ID | FR2704861270 ([FedRAMP Marketplace listing](https://www.fedramp.gov/marketplace/products/FR2704861270/)) |
 | UEI | N9JQYHNTTDA5 |
-| FedRAMP ID | BuildOps, Inc. - BuildOps (until FedRAMP assigns one) |
 | Service model | SaaS |
 | Deployment model | Public Cloud |
 | Business categories | Construction, Operations Management, Customer Relations Management (CRM), Fleet Management, Finance, Analytics |
 | Website | https://buildops.com/ |
-| Next Ongoing Certification Report | **2027-03-12**, then every 3 months |
+| Next Ongoing Certification Report | **2027-02-26**, then every 3 months |
 | FedRAMP Recognized assessment service | None (optional for Class A) |
 
 ## Service description
@@ -66,4 +66,4 @@ All services are security category **Low**.
 
 The SOC 2 Type II report and bridge letter, the Security Decision Record, Ongoing Certification Reports, security policies and penetration test summary are in the BuildOps Trust Center: https://trust.buildops.com. Requests from .gov, .mil and .fed.us email addresses are approved automatically, with no manual review and no NDA, for 3 months. Questions: fedramp@buildops.com.
 
-_Last updated 2026-11-18 (Certification Package Overview version 1.4)._
+_Last updated 2026-11-30 (Certification Package Overview version 1.6)._
