@@ -13,7 +13,7 @@
   "serviceAcronym": "BuildOps",
   "serviceDescription": "BuildOps is a multi-tenant, cloud-based software platform for commercial contractors and subcontractors in the mechanical, electrical, plumbing (MEP), and fire and life safety (FLS) industries. It provides one system for managing service and project work end to end: customer relationship management, quoting, dispatching and scheduling, field service and time tracking through web and mobile applications, service agreements, job costing, invoicing, payments, fleet management, and reporting.\n\nThe platform is hosted on Amazon Web Services (AWS) in the US East (N. Virginia, us-east-1) region across multiple Availability Zones, with US East (Ohio, us-east-2) held as a cold-standby recovery region. All customer data is stored in the United States. AI features are off by default for federal agency tenants and are enabled only if the agency opts in. BuildOps operates the platform under an information security program independently examined in a SOC 2 Type II report against the AICPA Trust Services Criteria for Security.",
   "certificationType": "20x",
-  "certificationClass": "Class A",
+  "certificationClass": "A",
   "website": "https://buildops.com/",
   "logo": "https://cdn.prod.website-files.com/69ca5a8696b428c0fbc088cf/69ea531f364dbd06ba5554b1_buildops_logo.webp"
  },
