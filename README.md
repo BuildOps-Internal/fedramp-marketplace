@@ -66,4 +66,4 @@ All services are security category **Low**.
 
 The SOC 2 Type II report and bridge letter, the Security Decision Record, Ongoing Certification Reports, security policies and penetration test summary are in the BuildOps Trust Center: https://trust.buildops.com. Requests from .gov, .mil and .fed.us email addresses are approved automatically, with no manual review and no NDA, for 3 months. Questions: fedramp@buildops.com.
 
-_Last updated 2026-11-30 (Certification Package Overview version 1.6)._
+_Last updated 2026-12-09 (Certification Package Overview version 1.7)._
